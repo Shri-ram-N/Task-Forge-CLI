@@ -1,4 +1,4 @@
-# Task Forge 🚀
+# Task Forge 
 
 A Python-based command-line Task Management application that helps users organize, track, and manage their daily tasks through an interactive terminal interface.
 
@@ -11,7 +11,7 @@ The application supports task creation, viewing, searching, updating, and deleti
 
 ---
 
-## ✨ Features
+## Features
 
 - ✅ Add new tasks
 - ✅ View all tasks
@@ -128,7 +128,7 @@ wcwidth==0.2.13
 
 ---
 
-## 🎮 Usage
+## Usage
 
 After running the application:
 
@@ -150,7 +150,7 @@ Use arrow keys to navigate and press Enter to select an option.
 
 ---
 
-## 🔮 Future Improvements
+## Future Improvements
 
 - Add database support using MySQL/PostgreSQL
 - Add user authentication
@@ -161,7 +161,7 @@ Use arrow keys to navigate and press Enter to select an option.
 
 ---
 
-## 📚 Learning Outcomes
+## Learning Outcomes
 
 Through this project, I learned:
 
@@ -175,6 +175,6 @@ Through this project, I learned:
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 SHRI RAM N
